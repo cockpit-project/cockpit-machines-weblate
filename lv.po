@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-10 17:18+0000\n"
-"PO-Revision-Date: 2026-12-03 15:52+0000\n"
+"PO-Revision-Date: 2026-12-11 17:08+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/cockpit/"
 "cockpit-machines/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/index.html:5
 msgid "Virtual machines management"
@@ -875,7 +875,7 @@ msgstr "Palaist skatītāju"
 
 #: src/components/vm/vmMigrateDialog.tsx:51
 msgid "Destination URI"
-msgstr "Mērķa URI"
+msgstr "Galamērķa URI"
 
 #: src/components/vm/vmMigrateDialog.tsx:55
 msgid "Example, $0"
@@ -894,7 +894,7 @@ msgid ""
 "The migrated VM configuration is removed from the source host. The "
 "destination host is considered the new home of the VM."
 msgstr ""
-"Migrētās VM konfigurācija tiek noņemta no avota resursdatora. Mērķa "
+"Migrētās VM konfigurācija tiek noņemta no avota resursdatora. Galamērķa "
 "resursdators tiek uzskatīts par VM jaunajām mājām."
 
 #: src/components/vm/vmMigrateDialog.tsx:83
@@ -906,7 +906,7 @@ msgid ""
 "A copy of the VM will run on the destination and will disappear when it is "
 "shut off. Meanwhile, the origin host keeps its copy of the VM configuration."
 msgstr ""
-"VM kopija darbosies mērķī un pazudīs, kad tiks izslēgta. Tikmēr avota "
+"VM kopija darbosies galamērķī un pazudīs, kad tiks izslēgta. Tikmēr avota "
 "resursdators patur savu VM konfigurācijas kopiju."
 
 #: src/components/vm/vmMigrateDialog.tsx:91
@@ -928,7 +928,7 @@ msgid ""
 "storage. This can be a shared storage pool, NFS, or any other method of "
 "sharing storage."
 msgstr ""
-"Izmantojiet krātuvei to pašu atrašanās vietu gan avota, gan mērķa "
+"Izmantojiet krātuvei to pašu atrašanās vietu gan avota, gan galamērķa "
 "resursdatorā. Tas var būt koplietots krātuves pūls, NFS vai jebkurš cits "
 "krātuves koplietošanas veids."
 
@@ -953,7 +953,7 @@ msgstr "Krātuve atrodas koplietotā vietā"
 
 #: src/components/vm/vmMigrateDialog.tsx:164
 msgid "Destination URI must not be empty"
-msgstr "Mērķa URI nevar būt tukšs"
+msgstr "Galamērķa URI nevar būt tukšs"
 
 #: src/components/vm/vmMigrateDialog.tsx:190
 msgid "Migration failed"
@@ -962,15 +962,15 @@ msgstr "Migrācija neizdevās"
 #: src/components/vm/vmMigrateDialog.tsx:211
 msgid ""
 "Do not run this VM on the origin and destination hosts at the same time."
-msgstr "Nedarbiniet šo VM avota un mērķa resursdatorā vienlaikus."
+msgstr "Nedarbiniet šo VM avota un galamērķa resursdatorā vienlaikus."
 
 #: src/components/vm/vmMigrateDialog.tsx:213
 msgid ""
 "All VM activity, including storage, will be temporary. This will result in "
 "data loss on the destination host."
 msgstr ""
-"Visa VM darbība, arī krātuve, būs pagaidu. Tas izraisīs datu zudumu mērķa "
-"resursdatorā."
+"Visa VM darbība, arī krātuve, būs pagaidu. Tas izraisīs datu zudumu "
+"galamērķa resursdatorā."
 
 #: src/components/vm/vmMigrateDialog.tsx:234
 msgid "Migrate VM to another host"
@@ -979,7 +979,8 @@ msgstr "Migrēt VM uz citu resursdatoru"
 #: src/components/vm/vmMigrateDialog.tsx:235
 msgid ""
 "Storage volumes must be shared between this host and the destination host."
-msgstr "Krātuves sējumiem jābūt koplietotiem starp šo un mērķa resursdatoru."
+msgstr ""
+"Krātuves sējumiem jābūt koplietotiem starp šo un galamērķa resursdatoru."
 
 #: src/components/vm/usesSpice.tsx:26
 msgid "Uses SPICE"
@@ -2476,19 +2477,19 @@ msgstr "Nosaukumam nevajadzētu būt tukšam"
 
 #: src/components/networks/createNetworkDialog.tsx:83
 msgid "Mask or prefix length should not be empty"
-msgstr "Maskai vai priedēkļa garumam nevajadzētu būt tukšam"
+msgstr "Maskai vai prefiksa garumam nevajadzētu būt tukšam"
 
 #: src/components/networks/createNetworkDialog.tsx:87
 msgid "Invalid IPv4 mask or prefix length"
-msgstr "Nederīga IPv4 maska vai priedēkļa garums"
+msgstr "Nederīga IPv4 maska vai prefiksa garums"
 
 #: src/components/networks/createNetworkDialog.tsx:90
 msgid "IPv4 prefix length must be a multiple of 8"
-msgstr "IPv4 priedēkļa garumam jābūt 8 daudzkārtnim"
+msgstr "IPv4 prefiksa garumam jābūt 8 daudzkārtnim"
 
 #: src/components/networks/createNetworkDialog.tsx:93
 msgid "IPv4 prefix length must be 24 or less"
-msgstr "IPv4 priedēkļa garumam jābūt 24 vai mazākam"
+msgstr "IPv4 prefiksa garumam jābūt 24 vai mazākam"
 
 #: src/components/networks/createNetworkDialog.tsx:98
 msgid "IPv4 network should not be empty"
@@ -2537,11 +2538,11 @@ msgstr "Nederīga IPv6 adrese"
 
 #: src/components/networks/createNetworkDialog.tsx:136
 msgid "Prefix length should not be empty"
-msgstr "Priedēkļa garumam nevajadzētu būt tukšam"
+msgstr "Prefiksa garumam nevajadzētu būt tukšam"
 
 #: src/components/networks/createNetworkDialog.tsx:138
 msgid "Invalid IPv6 prefix"
-msgstr "Nederīgs IPv6 priedēklis"
+msgstr "Nederīgs IPv6 prefikss"
 
 #: src/components/networks/createNetworkDialog.tsx:174
 msgid "Unique network name"
@@ -2594,7 +2595,7 @@ msgstr "IPv4 adrese"
 
 #: src/components/networks/createNetworkDialog.tsx:344
 msgid "Mask or prefix length"
-msgstr "Maska vai priedēkļa garums"
+msgstr "Maska vai prefiksa garums"
 
 #: src/components/networks/createNetworkDialog.tsx:378
 #: src/components/networks/networkOverviewTab.tsx:156
@@ -2603,7 +2604,7 @@ msgstr "IPv6 adrese"
 
 #: src/components/networks/createNetworkDialog.tsx:385
 msgid "Prefix length"
-msgstr "Priedēkļa garums"
+msgstr "Prefiksa garums"
 
 #: src/components/networks/createNetworkDialog.tsx:498
 msgid "Virtual network failed to be created"
@@ -2653,7 +2654,7 @@ msgstr "Tīkla maska"
 
 #: src/components/networks/networkOverviewTab.tsx:165
 msgid "Prefix"
-msgstr "Priedēklis"
+msgstr "Prefikss"
 
 #: src/components/networks/networkOverviewTab.tsx:193
 msgid "add entry"
